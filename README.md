@@ -28,7 +28,7 @@
 
 **DojoSearch** is a web application built with native PHP following an **MVC** architecture. It allows users to browse, register for and manage martial arts events. Administrators can create, edit and delete events from a dedicated control panel.
 
----
+------
 
 ## Features
 
